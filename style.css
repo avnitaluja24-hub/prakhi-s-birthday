@@ -1,0 +1,21 @@
+:root {
+  --midnight: #0b1230;
+  --navy: #101b4a;
+  --wine: #5a0f2e;
+  --crimson: #c8203f;
+  --rose: #e58a9b;
+  --champagne: #f6e7d0;
+}
+
+body {
+  margin: 0;
+  background: var(--midnight);
+  display: grid;
+  place-items: center;
+  height: 100vh;
+}
+
+canvas {
+  background: linear-gradient(to bottom, var(--navy), var(--wine));
+  border-radius: 16px;
+}
